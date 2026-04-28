@@ -1,0 +1,9 @@
+{
+    "total_students": 10000,
+    "average_gpa": 3.62,
+    "highest_gpa": 4.0,
+    "lowest_gpa": 1.92,
+    "students_gpa_gt_3_5": 6557,
+    "count_gpa_gt_3_8": 4301,
+    "hard_workers_count": 3560
+}
